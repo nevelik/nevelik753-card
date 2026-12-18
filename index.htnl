@@ -8,151 +8,87 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="theme-color" content="#080808">
-
-<title>NEVELIK753 — Digital Card</title>
+<title>NEVELIK753</title>
 
 <style>
 
 * {
 
-    margin: 0;
-
-    padding: 0;
-
-    box-sizing: border-box;
+  box-sizing: border-box;
 
 }
 
 body {
 
-    min-height: 100vh;
+  margin: 0;
 
-    display: flex;
+  min-height: 100vh;
 
-    justify-content: center;
+  display: flex;
 
-    align-items: center;
+  justify-content: center;
 
-    padding: 20px;
+  align-items: center;
 
-    background:
+  background: #080808;
 
-        radial-gradient(circle at 50% 20%, #252525 0%, #080808 55%);
+  color: white;
 
-    color: #fff;
-
-    font-family: Arial, sans-serif;
+  font-family: Arial, sans-serif;
 
 }
 
 .card {
 
-    width: 100%;
+  width: 90%;
 
-    max-width: 390px;
+  max-width: 380px;
 
-    padding: 45px 28px;
+  padding: 45px 25px;
 
-    text-align: center;
+  text-align: center;
 
-    background: linear-gradient(145deg, #1d1d1d, #090909);
+  background: #111;
 
-    border: 1px solid #444;
+  border: 1px solid #292929;
 
-    border-radius: 25px;
-
-    box-shadow: 0 20px 70px rgba(0,0,0,.8);
-
-}
-
-.logo {
-
-    color: #aaa;
-
-    font-size: 11px;
-
-    letter-spacing: 6px;
+  border-radius: 24px;
 
 }
 
 h1 {
 
-    margin-top: 35px;
+  font-size: 32px;
 
-    font-size: 34px;
-
-    letter-spacing: 3px;
+  letter-spacing: 4px;
 
 }
 
-.subtitle {
+p {
 
-    margin-top: 12px;
+  color: #888;
 
-    color: #888;
-
-    font-size: 12px;
-
-    letter-spacing: 4px;
+  margin-bottom: 35px;
 
 }
 
-.line {
+a {
 
-    width: 55px;
+  display: block;
 
-    height: 2px;
+  padding: 17px;
 
-    background: #ddd;
+  background: white;
 
-    margin: 35px auto;
+  color: black;
 
-}
+  text-decoration: none;
 
-.telegram {
+  border-radius: 12px;
 
-    display: block;
+  font-weight: bold;
 
-    width: 100%;
-
-    padding: 19px;
-
-    background: #fff;
-
-    color: #080808;
-
-    border-radius: 12px;
-
-    text-decoration: none;
-
-    font-size: 15px;
-
-    font-weight: bold;
-
-    letter-spacing: 2px;
-
-    transition: .2s;
-
-}
-
-.telegram:hover {
-
-    background: #d7d7d7;
-
-    transform: translateY(-2px);
-
-}
-
-.footer {
-
-    margin-top: 35px;
-
-    color: #666;
-
-    font-size: 10px;
-
-    letter-spacing: 4px;
+  letter-spacing: 2px;
 
 }
 
@@ -163,79 +99,16 @@ h1 {
 <body>
 
 <div class="card">
-
-    <div class="logo">PERSONAL NFC</div>
-
-    <h1>NEVELIK753</h1>
-
-    <div class="subtitle">DIGITAL IDENTITY</div>
-
-    <div class="line"></div>
-
-    <a class="telegram"
-
-       href="https://t.me/neverlose753"
-
-       target="_blank"
-
-       rel="noopener noreferrer">
-
-       TELEGRAM ↗
-
-    </a>
-
-    <div class="footer">
-
-        TAP • CONNECT • EXPLORE
-
-    </div>
-
-</div>
-
-</body>
-
-</html>
-  transition: .2s;
-
-}
-
-a:active { transform: scale(.97); }
-
-.footer {
-
-  margin-top: 30px;
-
-  color: #555;
-
-  font-size: 10px;
-
-  letter-spacing: 3px;
-
-}
-
-</style>
-
-</head>
-
-<body>
-
-<div class="card">
-
-  <div class="logo">PERSONAL NFC</div>
 
   <h1>NEVELIK753</h1>
 
-  <div class="subtitle">DIGITAL IDENTITY</div>
+  <p>PERSONAL DIGITAL CARD</p>
 
-  <div class="line"></div>
-
-  <a href="https://t.me/neverlose753">
+  <a href="https://t.me/neverlose753" target="_blank">
 
     TELEGRAM ↗
 
   </a>
-
-  <div class="footer">TAP • CONNECT • EXPLORE</div>
 
 </div>
 
